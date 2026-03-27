@@ -114,9 +114,22 @@ This skill does **not** guarantee:
 
 It is a workflow improvement layer, not a substitute for domain expertise.
 
+## Installation
+
+### Option 1: Download the packaged skill
+
+Download the latest `.skill` file from the [Releases page](https://github.com/jeff8384/claude-code-paper-writing-skill/releases).
+
+Current release:
+- [v0.1.0](https://github.com/jeff8384/claude-code-paper-writing-skill/releases/tag/v0.1.0)
+
+### Option 2: Use the source files directly
+
+Clone this repository and place the skill in the appropriate local skills directory for your agent environment.
+
 ## Packaging
 
-If you want to package this as a distributable `.skill` artifact, do that from your local skill tooling workflow.
+If you want to package this as a distributable `.skill` artifact yourself, do that from your local skill tooling workflow.
 
 ## License
 
